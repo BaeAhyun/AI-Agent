@@ -1,0 +1,10 @@
+[
+  {"id": "alley", "name": "골목", "name_en": "Alley", "description": "고양이들이 소식을 주고받는 좁은 골목.", "metadata": {"tags": ["social"]}},
+  {"id": "cafe", "name": "카페 앞", "name_en": "Cafe", "description": "향긋한 냄새와 간식 기회가 있는 곳.", "metadata": {"tags": ["food"]}},
+  {"id": "fish-market", "name": "어시장", "name_en": "Fish Market", "description": "이른 시간부터 활기가 넘치는 시장.", "metadata": {"tags": ["food", "busy"]}},
+  {"id": "park", "name": "공원", "name_en": "Park", "description": "햇볕과 나무 그늘이 함께 있는 넓은 공간.", "metadata": {"tags": ["rest"]}},
+  {"id": "wall", "name": "담벼락", "name_en": "Wall", "description": "마을을 내려다보기 좋은 높은 담.", "metadata": {"tags": ["watch"]}},
+  {"id": "empty-house", "name": "빈집", "name_en": "Empty House", "description": "비를 피하고 조용히 쉴 수 있는 오래된 집.", "metadata": {"tags": ["shelter"]}},
+  {"id": "fountain", "name": "분수대", "name_en": "Fountain", "description": "새와 고양이가 모이는 시원한 광장.", "metadata": {"tags": ["water", "social"]}}
+]
+

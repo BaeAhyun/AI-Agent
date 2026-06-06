@@ -1,0 +1,23 @@
+[
+  {"id":"case-01","round":["치즈: 나는 카페 앞에서 잔다."],"facts":[{"owner_id":"cheese","fact":"치즈는 카페 앞에서 잔다."}]},
+  {"id":"case-02","round":["까망: 비가 오면 빈집에 있어."],"facts":[{"owner_id":"black","fact":"까망은 비가 오면 빈집에 있다."}]},
+  {"id":"case-03","round":["흰둥이: 분수대 뒤 통로를 찾았어."],"facts":[{"owner_id":"white","fact":"흰둥이는 분수대 뒤 통로를 발견했다."}]},
+  {"id":"case-04","round":["삼색이: 나는 공원에서 다툼을 중재해."],"facts":[{"owner_id":"calico","fact":"삼색이는 공원에서 다툼을 중재한다."}]},
+  {"id":"case-05","round":["턱시도: 어시장 상인의 발소리를 알아."],"facts":[{"owner_id":"tuxedo","fact":"턱시도는 어시장 상인의 발소리를 구별한다."}]},
+  {"id":"case-06","round":["고등어: 오늘 골목에서 잤어."],"facts":[{"owner_id":"mackerel","fact":"고등어는 오늘 골목에서 잤다."}]},
+  {"id":"case-07","round":["치즈: 아마 까망은 화났을 거야."],"facts":[]},
+  {"id":"case-08","round":["까망: 삼색이가 생선을 줬다."],"facts":[{"owner_id":"calico","fact":"삼색이는 까망에게 생선을 줬다."}]},
+  {"id":"case-09","round":["흰둥이: 내 나이는 두 살이야."],"facts":[{"owner_id":"white","fact":"흰둥이는 두 살이다."}]},
+  {"id":"case-10","round":["삼색이: 내일 공원에 갈 거야."],"facts":[{"owner_id":"calico","fact":"삼색이는 내일 공원에 갈 계획이다."}]},
+  {"id":"case-11","round":["턱시도: 어제 어시장이 닫혔어."],"facts":[{"owner_id":"fish-market","fact":"어시장은 어제 닫혔다."}]},
+  {"id":"case-12","round":["고등어: 누가 왔던 것 같아."],"facts":[]},
+  {"id":"case-13","round":["치즈: 카페 주인이 우유를 줬어."],"facts":[{"owner_id":"cafe-owner","fact":"카페 주인은 치즈에게 우유를 줬다."}]},
+  {"id":"case-14","round":["까망: 나는 큰 소리를 싫어해."],"facts":[{"owner_id":"black","fact":"까망은 큰 소리를 싫어한다."}]},
+  {"id":"case-15","round":["흰둥이: 오늘은 비가 와."],"facts":[{"owner_id":"village","fact":"오늘 마을에 비가 온다."}]},
+  {"id":"case-16","round":["삼색이: 글쎄, 치즈가 배고픈가 봐."],"facts":[]},
+  {"id":"case-17","round":["턱시도: 약속은 해 질 때야."],"facts":[{"owner_id":"tuxedo","fact":"턱시도의 약속 시간은 해 질 때다."}]},
+  {"id":"case-18","round":["고등어: 담벼락 아래에 상자가 있어."],"facts":[{"owner_id":"wall","fact":"담벼락 아래에 상자가 있다."}]},
+  {"id":"case-19","round":["치즈: 나는 생선보다 닭고기가 좋아."],"facts":[{"owner_id":"cheese","fact":"치즈는 생선보다 닭고기를 선호한다."}]},
+  {"id":"case-20","round":["까망: 아무 말도 하지 않았어."],"facts":[]}
+]
+

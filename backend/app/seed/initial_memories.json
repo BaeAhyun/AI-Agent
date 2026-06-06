@@ -1,0 +1,9 @@
+[
+  {"knower_id": "mackerel", "owner_id": "cheese", "fact": "치즈는 카페가 닫기 직전에 간식이 나온다는 것을 안다.", "source_agent_id": "cheese", "source_type": "initial", "confidence": 0.9},
+  {"knower_id": "cheese", "owner_id": "black", "fact": "까망은 비 오는 날 빈집의 마른 자리를 양보한다.", "source_agent_id": null, "source_type": "observed", "confidence": 0.8},
+  {"knower_id": "black", "owner_id": "calico", "fact": "삼색이는 다툼이 생기면 공원으로 불러 대화하게 한다.", "source_agent_id": "calico", "source_type": "initial", "confidence": 0.9},
+  {"knower_id": "calico", "owner_id": "white", "fact": "흰둥이는 분수대 뒤편의 작은 통로를 발견했다.", "source_agent_id": "white", "source_type": "initial", "confidence": 0.7},
+  {"knower_id": "white", "owner_id": "tuxedo", "fact": "턱시도는 어시장 상인의 발소리를 구별한다.", "source_agent_id": "tuxedo", "source_type": "initial", "confidence": 0.8},
+  {"knower_id": "tuxedo", "owner_id": "mackerel", "fact": "고등어는 골목에서 들은 비밀을 쉽게 퍼뜨리지 않는다.", "source_agent_id": "mackerel", "source_type": "initial", "confidence": 0.85}
+]
+

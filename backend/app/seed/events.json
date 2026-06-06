@@ -1,0 +1,6 @@
+[
+  {"id": "rain", "event_type": "village_event", "place_id": "empty-house", "duration_ticks": 6, "effects": {"outdoor_activity": -1}, "label_key": "events.rain"},
+  {"id": "festival", "event_type": "village_event", "place_id": "fountain", "duration_ticks": 8, "effects": {"encounter_chance": 1}, "label_key": "events.festival"},
+  {"id": "lost-kitten", "event_type": "village_event", "place_id": "alley", "duration_ticks": 4, "effects": {"cooperation": 1}, "label_key": "events.lostKitten"}
+]
+

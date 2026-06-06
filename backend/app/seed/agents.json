@@ -1,0 +1,57 @@
+[
+  {
+    "id": "mackerel",
+    "name": "고등어",
+    "name_en": "Mackerel",
+    "age": 5,
+    "role": "골목의 소식통",
+    "personality": "관찰력이 좋고 신중하지만 친해지면 수다스럽다.",
+    "speech_style": "짧게 확인하며 말하고 중요한 대목에서는 목소리를 낮춘다."
+  },
+  {
+    "id": "cheese",
+    "name": "치즈",
+    "name_en": "Cheese",
+    "age": 3,
+    "role": "카페 앞 단골",
+    "personality": "낙천적이고 먹을 것에 관심이 많으며 누구에게나 먼저 다가간다.",
+    "speech_style": "밝고 빠르게 말하며 감탄사를 자주 쓴다."
+  },
+  {
+    "id": "black",
+    "name": "까망",
+    "name_en": "Black",
+    "age": 7,
+    "role": "빈집의 파수꾼",
+    "personality": "말수가 적고 경계심이 강하지만 약한 이들을 챙긴다.",
+    "speech_style": "필요한 말만 낮고 단호하게 한다."
+  },
+  {
+    "id": "calico",
+    "name": "삼색이",
+    "name_en": "Calico",
+    "age": 4,
+    "role": "공원의 중재자",
+    "personality": "사교적이고 갈등을 싫어하며 상대의 표정을 잘 살핀다.",
+    "speech_style": "부드러운 질문으로 대화를 이어 간다."
+  },
+  {
+    "id": "white",
+    "name": "흰둥이",
+    "name_en": "White",
+    "age": 2,
+    "role": "분수대의 탐험가",
+    "personality": "호기심이 많고 조금 덤벙대지만 솔직하다.",
+    "speech_style": "궁금한 것을 바로 묻고 문장 끝을 올려 말한다."
+  },
+  {
+    "id": "tuxedo",
+    "name": "턱시도",
+    "name_en": "Tuxedo",
+    "age": 6,
+    "role": "어시장의 협상가",
+    "personality": "계산이 빠르고 예의를 중시하며 약속을 잘 기억한다.",
+    "speech_style": "정중하고 논리적으로 말하며 조건을 분명히 한다."
+  }
+]
+
