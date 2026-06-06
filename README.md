@@ -244,31 +244,6 @@ npm audit
 - `.env`, SQLite DB, 로그, 모델, 생성 리포트를 Git에서 제외
 - INFO 로그에 대화 원문이나 민감 입력을 기록하지 않음
 
-## 문제 해결
-
-### Ollama 연결 실패
-
-```powershell
-ollama serve
-ollama pull qwen2.5:7b
-.\.venv\Scripts\python.exe scripts\check_ollama.py
-```
-
-### 포트가 이미 사용 중인 경우
-
-`dev.ps1`은 백엔드 포트를 자동 변경합니다. 프론트 포트 `5173`이 사용 중이면 기존 Vite 서버를
-종료한 뒤 다시 실행합니다.
-
-```powershell
-Get-NetTCPConnection -LocalPort 5173 -State Listen
-```
-
-### 버튼을 눌러도 반응이 없는 경우
-
-- 브라우저에서 `Ctrl+F5`를 눌러 최신 프론트 코드를 불러옵니다.
-- 화면에 표시되는 오류 메시지를 확인합니다.
-- `http://127.0.0.1:<backend-port>/docs`가 열리는지 확인합니다.
-
 ## 프로젝트 구조
 
 ```text
@@ -293,18 +268,3 @@ myoyeon/
 ├─ scripts/
 └─ data/                 # Local SQLite database, Git ignored
 ```
-
-## 문서
-
-- [요구사항 명세 복원본](docs/requirements/myoyeon-srs.md)
-- [시스템 아키텍처](docs/architecture/system-overview.md)
-- [데이터 모델](docs/architecture/data-model.md)
-- [인수 테스트 계획](docs/test/acceptance-test-plan.md)
-- [OpenAPI 스냅샷](docs/api/openapi.json)
-
-## 개발 상태
-
-현재 버전은 로컬 실행과 핵심 시뮬레이션 흐름을 검증하기 위한 MVP입니다. Ollama 어댑터와
-구조화 출력 경계가 구현되어 있으며, 기본 fallback 시뮬레이션으로 Planning, Encounter,
-Conversation, Relation 및 Report 전체 UI/API 흐름을 실행할 수 있습니다.
-
